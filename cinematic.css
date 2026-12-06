@@ -1,0 +1,22 @@
+/* Cinematic edition */
+#lte-progress{position:fixed;top:0;left:0;height:3px;width:100%;transform:scaleX(0);transform-origin:left;background:linear-gradient(90deg,#956c29,#ffe4a0);z-index:100;pointer-events:none}
+.lte-cinema-actions{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:20px auto}
+.lte-cinema-actions button,.lte-gallery-open,.lte-profile-open{background:#18151e;color:#f5d98b;border:1px solid #8e7440;padding:10px 16px;cursor:pointer}
+.lte-dialog{color:#f4f4f5;background:#111014;border:1px solid #a68a50;border-radius:20px;width:min(94vw,1000px);max-height:90dvh;padding:20px;box-shadow:0 0 70px #d4af3726}
+.lte-dialog::backdrop{background:#000d;backdrop-filter:blur(8px)}
+.lte-dialog img{display:block;max-width:100%;max-height:65dvh;object-fit:contain;margin:auto}
+.lte-dialog-controls{display:flex;gap:10px;justify-content:space-between;align-items:center;margin-top:12px;flex-wrap:wrap}
+.lte-dialog button{background:#211c14;color:#f5d98b;border:1px solid #8e7440;padding:10px 16px;cursor:pointer}
+.plot-photo{cursor:zoom-in}.plot-photo:focus-visible{outline:2px solid #f5d98b}
+#mitglieder .roster-group:first-of-type .member-card{border-color:#b38b45}
+#mitglieder .roster-group .member-card{cursor:pointer}
+.lte-rank{color:#f5d98b;font-size:12px;letter-spacing:.1em;display:block;margin-bottom:4px}
+.lte-world-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.lte-world-grid button{overflow:hidden;padding:0;background:#18181b;color:#f5d98b;border:1px solid #665332;cursor:pointer}
+.lte-world-grid img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover}.lte-world-grid span{display:block;padding:12px}
+.lte-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:28px 0}
+.lte-stats div{text-align:center;border:1px solid #665332;border-radius:14px;padding:20px;background:#18181b}.lte-stats strong{display:block;font-size:clamp(24px,5vw,44px)}
+.portal-energy{filter:drop-shadow(0 0 18px #c46aff)}
+.portal-hero-scene .portal-image{transition:filter .6s}.portal-hero-scene:hover .portal-image{filter:brightness(1.12) saturate(1.15)}
+.lte-day .ambient{filter:brightness(1.8)}.lte-day .portal-image{filter:brightness(1.25) saturate(.85)}
+@media(max-width:600px){.lte-world-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.lte-stats div{padding:10px}.lte-dialog{padding:12px}}
