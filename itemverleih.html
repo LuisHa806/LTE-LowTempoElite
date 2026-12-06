@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#100e0b">
+  <title>Itemverleih | Low Tempo Elite</title>
+  <style>
+    * { box-sizing: border-box }
+    body { margin: 0; background: radial-gradient(ellipse at top, #252015, #100e0b 56%); color: #f3ead9; font: 1rem/1.6 system-ui, sans-serif }
+    header, main { width: min(100% - 2rem, 68rem); margin-inline: auto }
+    header { min-height: 5rem; display: flex; align-items: center; justify-content: space-between; gap: 1rem; border-bottom: 1px solid #554629 }
+    a { color: #e8c981; text-underline-offset: .25em }
+    .brand { display: inline-flex; gap: .75rem; align-items: center; font-weight: 750 }
+    .brand img { width: 2rem; height: 2rem; object-fit: contain }
+    main { padding-block: clamp(2rem, 7vw, 5rem) }
+    h1, h2 { font-family: Georgia, serif; line-height: 1.12; color: #f4d899 }
+    h1 { font-size: clamp(2.6rem, 8vw, 5.2rem); margin: 0 }
+    h2 { margin-top: 0; font-size: 1.65rem }
+    p { max-width: 62ch; color: #cdc2ae }
+    .layout { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 1rem; margin-top: 2.5rem }
+    section { border: 1px solid #554629; background: #19160f; padding: clamp(1.2rem, 4vw, 2rem); border-radius: .65rem }
+    ul { padding-inline-start: 1.25rem }
+    li + li { margin-top: .5rem }
+    @media (max-width: 670px) { .layout { grid-template-columns: 1fr } }
+  </style>
+</head>
+<body>
+  <header>
+    <a class="brand" href="./"><img src="assets/lte-logo.webp" alt="">Low Tempo Elite</a>
+    <a href="./">Zur Startseite</a>
+  </header>
+  <main>
+    <h1>Itemverleih</h1>
+    <p>Werkzeuge und Ausrüstung für freigegebene LTE-Mitglieder auf OPSucht.</p>
+    <div class="layout">
+      <section aria-labelledby="catalog-title">
+        <h2 id="catalog-title">Itemkatalog</h2>
+        <p>Der Katalog wird gerade eingerichtet. Die ersten Items folgen mit Namen und Bildern.</p>
+      </section>
+      <section aria-labelledby="rules-title">
+        <h2 id="rules-title">So funktioniert der Verleih</h2>
+        <ul>
+          <li>Kostenlos für freigegebene Mitglieder nach der Probezeit.</li>
+          <li>Stundenweise oder ganztägig reservieren.</li>
+          <li>Normale Ausleihen haben keine feste Rückgabefrist.</li>
+        </ul>
+        <p>Discord-Anmeldung und Buchung sind in Vorbereitung.</p>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
