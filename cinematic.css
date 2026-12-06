@@ -11,12 +11,9 @@
 #mitglieder .roster-group:first-of-type .member-card{border-color:#b38b45}
 #mitglieder .roster-group .member-card{cursor:pointer}
 .lte-rank{color:#f5d98b;font-size:12px;letter-spacing:.1em;display:block;margin-bottom:4px}
-.lte-world-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
-.lte-world-grid button{overflow:hidden;padding:0;background:#18181b;color:#f5d98b;border:1px solid #665332;cursor:pointer}
-.lte-world-grid img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover}.lte-world-grid span{display:block;padding:12px}
 .lte-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:28px 0}
 .lte-stats div{text-align:center;border:1px solid #665332;border-radius:14px;padding:20px;background:#18181b}.lte-stats strong{display:block;font-size:clamp(24px,5vw,44px)}
 .portal-energy{filter:drop-shadow(0 0 18px #c46aff)}
 .portal-hero-scene .portal-image{transition:filter .6s}.portal-hero-scene:hover .portal-image{filter:brightness(1.12) saturate(1.15)}
 .lte-day .ambient{filter:brightness(1.8)}.lte-day .portal-image{filter:brightness(1.25) saturate(.85)}
-@media(max-width:600px){.lte-world-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.lte-stats div{padding:10px}.lte-dialog{padding:12px}}
+@media(max-width:600px){.lte-stats div{padding:10px}.lte-dialog{padding:12px}}
