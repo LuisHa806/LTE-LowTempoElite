@@ -1,0 +1,20 @@
+---
+interface Props {
+  name: string;
+  role: string;
+  initials: string;
+  avatar?: string;
+}
+const { name, role, initials, avatar } = Astro.props;
+const image = avatar ?? 'https://mc-heads.net/avatar/' + encodeURIComponent(name) + '/96.png';
+---
+<article class="member-card">
+  <span class="member-mark" aria-hidden="true" title={'Minecraft-Skin: ' + name}>
+    <span class="member-fallback">{initials}</span>
+    <img class="member-skin" src={image} alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.hidden=true" />
+  </span>
+  <div class="member-info relative z-[1] min-w-0">
+    <span class="member-name">{name}</span>
+    <span class="member-role">{role}</span>
+  </div>
+</article>

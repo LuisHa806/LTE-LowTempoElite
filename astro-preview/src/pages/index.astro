@@ -1,0 +1,18 @@
+---
+import '../styles/tailwind.css';
+import Members from '../components/Members.astro';
+import head from '../parts/head.html?raw';
+import beforeMembers from '../parts/before-members.html?raw';
+import afterMembers from '../parts/after-members.html?raw';
+---
+<!doctype html>
+<html lang="de">
+  <head>
+    <Fragment set:html={head} />
+  </head>
+  <body>
+    <Fragment set:html={beforeMembers} />
+    <Members />
+    <Fragment set:html={afterMembers} />
+  </body>
+</html>

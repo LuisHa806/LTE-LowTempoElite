@@ -1,0 +1,20 @@
+---
+import groups from '../data/members.json';
+import MemberCard from './MemberCard.astro';
+---
+<section class="section wrap content-section" id="mitglieder">
+  <div class="section-head reveal">
+        <div class="kicker">Die Gesichter von LTE</div>
+        <h2>Unsere Clancrew.</h2>
+        <p>Lerne die Spieler hinter Low Tempo Elite kennen — geordnet nach Leitung, Team, Mitgliedern und Probys.</p>
+      </div>
+  {groups.map(({ label, note, members }) => (
+    <div class="roster-group reveal">
+      <h3 class="roster-heading">{label}</h3>
+      {note && <p>{note}</p>}
+      <div class="member-grid">
+        {members.map(member => <MemberCard {...member} />)}
+      </div>
+    </div>
+  ))}
+</section>

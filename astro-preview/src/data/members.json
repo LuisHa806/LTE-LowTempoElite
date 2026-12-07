@@ -1,0 +1,85 @@
+[
+  {
+    "label": "Clanleitung",
+    "members": [
+      {
+        "name": "WuchiTV",
+        "role": "LTE-Owner",
+        "initials": "WU"
+      },
+      {
+        "name": "Hantox",
+        "role": "LTE Co-Owner",
+        "initials": "HA"
+      },
+      {
+        "name": "JWB06",
+        "role": "LTE Co-Owner",
+        "initials": "JW"
+      }
+    ]
+  },
+  {
+    "label": "Team",
+    "members": [
+      {
+        "name": "xKEKS03x",
+        "role": "Team",
+        "initials": "xK"
+      }
+    ]
+  },
+  {
+    "label": "Mitglieder",
+    "members": [
+      {
+        "name": "BlueN8Bear",
+        "role": "Member",
+        "initials": "B8"
+      },
+      {
+        "name": ".Eric58149",
+        "role": "Member",
+        "initials": "ER",
+        "avatar": "https://api.mcheads.org/head/.Eric58149/96"
+      },
+      {
+        "name": ".SealedTuba08676",
+        "role": "Member",
+        "initials": "ST",
+        "avatar": "https://api.mcheads.org/head/.SealedTuba08676/96"
+      },
+      {
+        "name": "Thilo277",
+        "role": "Member",
+        "initials": "TH"
+      },
+      {
+        "name": "Vollkorncelina",
+        "role": "Member",
+        "initials": "VC"
+      }
+    ]
+  },
+  {
+    "label": "Proby",
+    "note": "Mitglieder auf Probezeit.",
+    "members": [
+      {
+        "name": "BratoricoKunYT",
+        "role": "Proby",
+        "initials": "BR"
+      },
+      {
+        "name": "Inkorrekt_",
+        "role": "Proby",
+        "initials": "IN"
+      },
+      {
+        "name": "LePaul",
+        "role": "Proby",
+        "initials": "LP"
+      }
+    ]
+  }
+]
