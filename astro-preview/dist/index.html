@@ -1,0 +1,496 @@
+<!DOCTYPE html><html lang="de"> <head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#090909">
+  <meta name="description" content="Low Tempo Elite – den Clan für Citybuild, gemeinsame Projekte und entspanntes Zusammenspiel.">
+  <title>LTE — Low Tempo Elite</title>
+  <style>
+    :root{color-scheme:dark;--bg:#090909;--panel:#11100e;--panel2:#171512;--gold:#d6b46d;--gold2:#f0d99c;--muted:#aaa49a;--line:#4a3d25;--white:#f4efe4;--max:1180px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font:15px/1.55 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif;overflow-x:hidden}a{color:inherit;text-decoration:none}button{font:inherit}.wrap{max-width:var(--max);margin:auto;padding:0 28px}
+    .ambient{position:fixed;inset:0;pointer-events:none;z-index:-1;background:radial-gradient(ellipse at 50% 15%,#8f6d3028,transparent 42%),radial-gradient(ellipse at 92% 54%,#c49a3e0d,transparent 32%),linear-gradient(180deg,#0b0b0a,#090909 48%,#0c0b09)}.grain{position:fixed;inset:0;z-index:5;pointer-events:none;opacity:.09;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.22'/%3E%3C/svg%3E")}
+    .top{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff12}.brand{display:flex;align-items:center;gap:11px;font-weight:800;letter-spacing:.11em}.brand img{width:39px;height:39px;object-fit:contain;filter:drop-shadow(0 0 10px #cfad5a55)}.brand b{font-size:16px;color:var(--gold2)}.nav{display:flex;gap:28px;align-items:center;font-size:12px;color:#c4bdae}.nav a:hover{color:var(--gold2)}.nav .nav-cta{padding:10px 15px;border:1px solid #9c7b3c;border-radius:4px;color:var(--gold2);letter-spacing:.06em;text-transform:uppercase;font-size:10px}.nav-cta:hover{background:#b9974c18}
+    .hero{min-height:690px;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:34px;position:relative;padding-top:36px;padding-bottom:62px}.hero-copy{position:relative;z-index:2}.eyebrow{display:flex;align-items:center;gap:11px;color:var(--gold);font-size:10px;letter-spacing:.27em;text-transform:uppercase}.eyebrow:before{content:"";display:block;width:30px;height:1px;background:var(--gold)}h1{font-family:Georgia,"Times New Roman",serif;font-weight:500;font-size:clamp(53px,7.2vw,92px);line-height:.91;letter-spacing:-.055em;margin:23px 0 21px;text-shadow:0 5px 36px #000}.h1-gold{color:var(--gold2);display:block;font-style:italic}.hero-copy p{max-width:480px;color:#c1bbb0;font-size:16px;line-height:1.8;margin:0 0 30px}.actions{display:flex;gap:12px;align-items:center;flex-wrap:wrap}.button{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:13px 19px;border:1px solid #bb9851;background:linear-gradient(135deg,#d1ae65,#947033);color:#17130b;text-transform:uppercase;font-size:10px;letter-spacing:.13em;font-weight:850;transition:transform .25s,box-shadow .25s}.button:hover{transform:translateY(-3px);box-shadow:0 10px 28px #b28c3b44}.button-quiet{background:transparent;color:#e6d9ba;border-color:#6c5a36}.button-quiet:hover{background:#c8a45612}.hero-note{font-size:10px;color:#8b857c;margin-top:18px;letter-spacing:.04em}
+    .sigil-stage{height:520px;display:grid;place-items:center;position:relative;perspective:1100px;isolation:isolate}.sigil-stage:before,.sigil-stage:after{content:"";position:absolute;border:1px solid #d7b66527;border-radius:50%;width:430px;height:430px;transform:rotateX(66deg) rotateZ(-18deg);box-shadow:0 0 60px #b9902b13,inset 0 0 34px #c9a54b0b}.sigil-stage:after{width:350px;height:350px;border-style:dashed;border-color:#d7b66536;animation:orbit 54s linear infinite}.orbit-mark{position:absolute;width:490px;height:490px;border:1px solid #d3b26316;border-radius:50%;transform:rotateX(71deg) rotateZ(22deg);animation:orbit2 72s linear infinite}.orbit-mark:before,.orbit-mark:after{content:"✦";position:absolute;color:#d6b46d;font-size:12px;text-shadow:0 0 12px #d6b46d;left:11%;top:15%}.orbit-mark:after{left:auto;right:9%;top:auto;bottom:18%;font-size:9px}.coin-wrap{width:294px;height:294px;position:relative;display:grid;place-items:center;transform-style:preserve-3d;transition:transform .18s ease-out;animation:float 6s ease-in-out infinite;filter:drop-shadow(0 42px 36px #000c)}.coin-wrap:before{content:"";position:absolute;inset:1px;border-radius:50%;background:linear-gradient(135deg,#f0d99c,#604823 22%,#e8cf8c 40%,#533b1b 65%,#c6a255);transform:translateZ(-18px);box-shadow:0 0 70px #d6b46d30}.coin-wrap:after{content:"";position:absolute;inset:9px;border-radius:50%;border:1px solid #fff0b9a3;box-shadow:inset 0 0 18px #fff1be4d,0 0 0 8px #0c0b09,0 0 0 9px #b38e43}.coin-inner{position:absolute;inset:17px;border-radius:50%;background:radial-gradient(circle at 35% 25%,#33302a,#11110f 56%,#252117);display:grid;place-items:center;overflow:hidden;transform:translateZ(10px);border:1px solid #b69650}.coin-inner:before{content:"";position:absolute;inset:7px;border:1px solid #c6a65f55;border-radius:50%;box-shadow:inset 0 0 20px #c69f4844}.coin-inner img{width:90%;height:90%;object-fit:contain;position:relative;z-index:1;filter:drop-shadow(0 5px 10px #000)}.coin-floor{position:absolute;width:340px;height:95px;bottom:24px;border-radius:50%;background:radial-gradient(ellipse,#b995461e,transparent 68%);filter:blur(3px);transform:rotateX(66deg)}.spark{position:absolute;color:#e7c87a;opacity:.8;text-shadow:0 0 14px #e3c46e;animation:twinkle 3.6s ease-in-out infinite}.s1{font-size:14px;left:13%;top:25%}.s2{font-size:9px;right:13%;top:30%;animation-delay:1.1s}.s3{font-size:12px;left:19%;bottom:22%;animation-delay:2s}.s4{font-size:8px;right:19%;bottom:19%;animation-delay:.6s}.sigil-caption{position:absolute;bottom:3px;color:#9e916e;text-transform:uppercase;letter-spacing:.24em;font-size:9px}
+    .warp-access{position:relative;z-index:1;padding:34px 28px 74px}
+    .warp-panel{position:relative;isolation:isolate;overflow:hidden;display:grid;grid-template-columns:1.15fr .85fr;min-height:350px;border:1px solid #7d5b9d;background:radial-gradient(ellipse at 75% 50%,#8a38b629,transparent 40%),linear-gradient(120deg,#141016,#0c0b0e 65%,#120d17);box-shadow:0 24px 70px #0009,0 0 55px #a746dc18}
+    .warp-panel:before{content:"";position:absolute;z-index:-1;left:-15%;right:-15%;top:-50%;height:1px;background:linear-gradient(90deg,transparent,#f1d5ff,#ac4dff,transparent);box-shadow:0 0 24px 4px #ba56ff80;animation:warp-scan 7s ease-in-out infinite}
+    .warp-panel:after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(105deg,transparent 35%,#b74cff09 50%,transparent 66%);animation:warp-shimmer 9s ease-in-out infinite}
+    .warp-panel-copy{align-self:center;padding:clamp(25px,5vw,55px);position:relative;z-index:2}
+    .warp-kicker{display:flex;align-items:center;gap:10px;color:#d7b4ef;font-size:9px;letter-spacing:.25em;text-transform:uppercase}
+    .warp-live{width:7px;height:7px;border-radius:50%;background:#db9cff;box-shadow:0 0 12px #d46aff;animation:warp-live 1.8s ease-in-out infinite}
+    .warp-panel h2{font:500 clamp(35px,4.2vw,55px)/1.02 Georgia,"Times New Roman",serif;letter-spacing:-.045em;margin:15px 0 13px}
+    .warp-panel h2 em{color:#d9adff;font-style:italic;text-shadow:0 0 24px #a83de744}
+    .warp-panel-copy>p{max-width:530px;color:#bcb2c4;font-size:13px;line-height:1.8;margin:0 0 20px}
+    .warp-target{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:12px;color:#8f8694;font:700 9px/1.4 Inter,ui-sans-serif,system-ui,sans-serif;letter-spacing:.15em}
+    .warp-target span+span{border-left:1px solid #79648a;padding-left:12px}
+    .warp-target b{color:#eadcf1}
+    .warp-command{width:min(100%,370px);min-height:68px;display:flex;align-items:center;gap:14px;padding:12px 16px;position:relative;overflow:hidden;border:1px solid #af70d0;border-radius:4px;background:linear-gradient(110deg,#1c1422,#100d14);color:#f2e9f7;text-align:left;cursor:pointer;box-shadow:inset 0 0 24px #bd6eef12,0 0 22px #af59d326;transition:transform .22s,border-color .22s,box-shadow .22s}
+    .warp-command:before{content:"";position:absolute;inset:-1px;pointer-events:none;background:linear-gradient(100deg,transparent 35%,#f1d4ff26 50%,transparent 65%);transform:translateX(-110%);transition:transform .7s ease}
+    .warp-command:hover,.warp-command:focus-visible{transform:translateY(-2px);border-color:#e3b8ff;box-shadow:inset 0 0 24px #bd6eef20,0 0 30px #b75de650;outline:none}
+    .warp-command:hover:before,.warp-command:focus-visible:before{transform:translateX(110%)}
+    .warp-command-label{color:#9f8eaa;font:700 8px/1.3 Inter,ui-sans-serif,system-ui,sans-serif;letter-spacing:.17em;text-transform:uppercase}
+    .warp-command code{margin-left:auto;color:#f3dbff;font:700 clamp(17px,2.3vw,23px)/1.2 ui-monospace,SFMono-Regular,Consolas,monospace;letter-spacing:.035em;text-shadow:0 0 17px #be73f2}
+    .warp-copy-icon{color:#d7b4ef;font-size:19px;line-height:1}
+    .warp-copy-status{display:block;min-height:18px;margin:8px 0 0;color:#9f95a5;font-size:10px;letter-spacing:.03em}
+    .warp-copy-status.is-copied{color:#dfc0ff}
+    .warp-visual{position:relative;min-height:320px;display:grid;place-items:center;overflow:hidden;perspective:700px}
+    .warp-visual:before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 56%,#b73dff24,transparent 55%),linear-gradient(90deg,transparent,#e3b7ff09,transparent)}
+    .warp-ring{position:absolute;left:50%;top:49%;width:clamp(220px,27vw,330px);aspect-ratio:1;border:1px solid #d1a8ee91;border-radius:50%;transform:translate(-50%,-50%) rotateX(62deg) rotateZ(-20deg);box-shadow:0 0 20px #b74cf566,inset 0 0 35px #a54fd722;animation:warp-orbit 24s linear infinite}
+    .warp-ring:before,.warp-ring:after{content:"";position:absolute;inset:11%;border:1px dashed #c384e990;border-radius:50%;box-shadow:0 0 19px #bb67f136}
+    .warp-ring:after{inset:25%;border-style:solid;border-color:#f0d5ff68;animation:warp-orbit-reverse 17s linear infinite}
+    .warp-portal-thumb{position:absolute;left:50%;top:48%;width:clamp(112px,13vw,152px);height:clamp(138px,18vw,190px);transform:translate(-50%,-50%);object-fit:cover;object-position:50% 46%;border:1px solid #d6a7ff;border-radius:5px;box-shadow:0 0 18px #d778ffb0,0 0 48px #9f38da88;filter:saturate(1.12) brightness(.78);animation:warp-photo-float 4.5s ease-in-out infinite}
+    @keyframes warp-photo-float{0%,100%{transform:translate(-50%,-50%)}50%{transform:translate(-50%,calc(-50% - 5px))}}
+    .warp-star{position:absolute;color:#eed7ff;text-shadow:0 0 12px #bd61ff;animation:warp-twinkle 2.4s ease-in-out infinite}
+    .warp-star.s1{left:20%;top:29%;font-size:15px}.warp-star.s2{right:17%;top:39%;font-size:10px;animation-delay:.8s}.warp-star.s3{left:28%;bottom:22%;font-size:9px;animation-delay:1.3s}.warp-star.s4{right:26%;bottom:25%;font-size:13px;animation-delay:.4s}
+    .warp-portal-tag{position:absolute;left:50%;bottom:18px;transform:translateX(-50%);width:max-content;padding:7px 11px;border:1px solid #a86fc4;background:#100c15d9;color:#dec2ef;font-size:8px;letter-spacing:.21em;text-transform:uppercase;box-shadow:0 0 18px #8c3ab542}
+    @keyframes warp-scan{0%,100%{transform:translateY(0);opacity:.2}50%{transform:translateY(570px);opacity:.9}}
+    @keyframes warp-shimmer{0%,100%{opacity:.35}50%{opacity:1}}
+    @keyframes warp-live{0%,100%{opacity:.55;box-shadow:0 0 6px #d46aff}50%{opacity:1;box-shadow:0 0 18px 4px #d46aff}}
+    @keyframes warp-orbit{to{transform:translate(-50%,-50%) rotateX(62deg) rotateZ(340deg)}}
+    @keyframes warp-orbit-reverse{to{transform:rotate(-360deg)}}
+    @keyframes warp-core-pulse{0%,100%{filter:drop-shadow(0 0 13px #d778ff) drop-shadow(0 0 26px #9f38da);opacity:.84}50%{filter:drop-shadow(0 0 23px #eccaff) drop-shadow(0 0 57px #c144ff);opacity:1}}
+    @keyframes warp-twinkle{0%,100%{transform:scale(.7);opacity:.3}50%{transform:scale(1.25);opacity:1}}
+    @media(max-width:760px){.warp-access{padding:24px 20px 60px}.warp-panel{grid-template-columns:1fr}.warp-panel-copy{padding:30px 25px 8px}.warp-visual{min-height:250px}.warp-ring{width:245px}.warp-panel h2{font-size:clamp(34px,8vw,48px)}}
+    @media(max-width:480px){.warp-access{padding:18px 17px 48px}.warp-panel-copy{padding:27px 20px 0}.warp-panel-copy>p{font-size:12px}.warp-command{gap:9px;padding:11px 12px}.warp-command-label{font-size:7px}.warp-visual{min-height:224px}}
+    .plot-gallery{padding:12px 28px 88px}
+    .plot-gallery-head{text-align:center;max-width:720px;margin:0 auto 32px}
+    .plot-gallery-kicker{color:#cda7ec;font-size:9px;letter-spacing:.25em;text-transform:uppercase}
+    .plot-gallery h2{font:500 clamp(34px,4.2vw,54px)/1.04 Georgia,"Times New Roman",serif;letter-spacing:-.04em;margin:12px 0}
+    .plot-gallery-head p{max-width:610px;margin:0 auto;color:#aaa2ae;font-size:13px;line-height:1.8}
+    .plot-gallery-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+    .plot-photo{position:relative;isolation:isolate;overflow:hidden;min-height:260px;aspect-ratio:16/9;margin:0;border:1px solid #554438;background:#100e11;box-shadow:0 16px 42px #0007;transition:transform .3s,border-color .3s,box-shadow .3s}
+    .plot-photo img{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover;object-position:center;filter:brightness(.76) saturate(.84);transform:scale(1.01);transition:transform .75s cubic-bezier(.2,.8,.2,1),filter .55s}
+    .plot-photo:nth-child(2) img{object-position:center 4%}
+    .plot-photo:after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(180deg,#09080b00 24%,#09080b12 47%,#09080be8 100%);box-shadow:inset 0 0 0 1px #e5c68414}
+    .plot-photo:hover{transform:translateY(-4px);border-color:#aa7bcc;box-shadow:0 22px 54px #000a,0 0 30px #a84bd820}
+    .plot-photo:hover img{transform:scale(1.055);filter:brightness(.94) saturate(1.04)}
+    .plot-photo figcaption{position:absolute;z-index:2;left:22px;right:18px;bottom:19px;pointer-events:none}
+    .plot-photo-tag{color:#dbb8f0;font-size:8px;font-weight:800;letter-spacing:.21em;text-transform:uppercase}
+    .plot-photo h3{margin:6px 0 0;color:#f0e9dd;font:500 clamp(21px,2.8vw,30px)/1.1 Georgia,"Times New Roman",serif;text-shadow:0 2px 15px #000}
+    .plot-photo:focus-within,.plot-photo:focus-visible{outline:2px solid #d8adef;outline-offset:3px}
+    @media(max-width:640px){.plot-gallery{padding:8px 20px 65px}.plot-gallery-grid{grid-template-columns:1fr;gap:12px}.plot-photo{min-height:225px}.plot-photo figcaption{left:17px;bottom:15px}.plot-gallery-head{margin-bottom:24px}}
+    .ticker{height:54px;border-top:1px solid #6e5b31;border-bottom:1px solid #6e5b31;background:linear-gradient(90deg,#c3a25a0b,#d7bb721b,#c3a25a0b);display:flex;align-items:center;overflow:hidden;white-space:nowrap}.ticker-track{display:flex;align-items:center;gap:29px;min-width:max-content;animation:marquee 36s linear infinite;color:#d2c199;letter-spacing:.23em;font-size:10px;text-transform:uppercase}.ticker i{font-style:normal;color:var(--gold);font-size:13px}
+    .section{padding:106px 0}.section-head{text-align:center;max-width:680px;margin:0 auto 42px}.kicker{color:var(--gold);font-size:10px;text-transform:uppercase;letter-spacing:.25em}.section h2{font-family:Georgia,"Times New Roman",serif;font-weight:500;font-size:clamp(34px,4.2vw,55px);letter-spacing:-.04em;line-height:1.05;margin:13px 0}.section-head p{color:var(--muted);font-size:14px;line-height:1.8;margin:0}.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.pillar{border:1px solid #3e3524;background:linear-gradient(150deg,#171512,#0f0f0e 70%);padding:27px 25px 30px;min-height:232px;position:relative;overflow:hidden;transition:transform .3s,border-color .3s}.pillar:hover{transform:translateY(-6px);border-color:#96763d}.pillar:after{content:"";position:absolute;width:150px;height:150px;border:1px solid #d6b46d18;transform:rotate(45deg);right:-86px;bottom:-95px}.pillar-no{font-family:Georgia,serif;color:#7a6334;font-size:32px}.pillar h3{font-family:Georgia,serif;font-size:22px;font-weight:500;color:#e7d7ae;margin:14px 0 8px}.pillar p{margin:0;color:#a9a397;font-size:12px;line-height:1.8;max-width:300px}
+    .manifesto{position:relative;padding:60px 8%;border:1px solid #5c4929;background:radial-gradient(ellipse at 50% 0,#a57d3222,transparent 55%),linear-gradient(135deg,#15130e,#0e0e0d);text-align:center;overflow:hidden}.manifesto:before,.manifesto:after{content:"";position:absolute;width:150px;height:150px;border:1px solid #b6964c40;transform:rotate(45deg);top:-113px;left:-66px}.manifesto:after{left:auto;top:auto;right:-66px;bottom:-113px}.manifesto blockquote{font-family:Georgia,serif;font-size:clamp(24px,3.2vw,39px);line-height:1.35;margin:0 auto 16px;max-width:760px;color:#e8ddc1}.manifesto blockquote em{color:var(--gold2)}.manifesto p{color:#9e9789;font-size:11px;letter-spacing:.13em;text-transform:uppercase;margin:0}
+    .about-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:54px;align-items:center}.about-mark{min-height:360px;display:grid;place-items:center;position:relative;background:radial-gradient(circle,#292215 0,#12110e 53%,transparent 72%)}.about-mark:before{content:"";position:absolute;width:280px;height:280px;border:1px solid #b08f4a66;border-radius:50%;box-shadow:0 0 60px #c29b4518,inset 0 0 40px #c29b4510}.about-mark:after{content:"";position:absolute;width:316px;height:316px;border:1px dashed #c9a45248;border-radius:50%;animation:orbit 90s linear infinite}.about-mark img{width:158px;height:158px;object-fit:contain;position:relative;z-index:1;filter:drop-shadow(0 10px 24px #000)}.about-copy h2{text-align:left;margin:12px 0 17px}.about-copy p{color:#aaa49a;line-height:1.9;font-size:13px;margin:0 0 15px}.about-list{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:23px}.about-list div{display:flex;align-items:center;gap:9px;color:#d8cfba;font-size:11px}.about-list i{font-style:normal;color:var(--gold);font-size:15px}
+    .closing{padding:24px 0 110px}.closing-card{display:flex;justify-content:space-between;gap:30px;align-items:center;padding:37px 42px;border:1px solid #5b492a;background:linear-gradient(110deg,#1b1710,#0e0e0d 70%);position:relative;overflow:hidden}.closing-card:after{content:"LTE";position:absolute;font:italic 150px Georgia,serif;color:#d5b45b08;right:20%;top:-40px;pointer-events:none}.closing-card h2{font:500 clamp(27px,3vw,40px)/1.1 Georgia,serif;margin:0 0 8px}.closing-card p{color:#a9a397;font-size:12px;margin:0}.footer{border-top:1px solid #ffffff15;padding:23px 0 32px;display:flex;justify-content:space-between;gap:15px;color:#817b70;font-size:10px;letter-spacing:.04em}.footer b{color:#c9b67e;letter-spacing:.13em}
+    .reveal{opacity:0;transform:translateY(25px);transition:opacity .75s ease,transform .75s ease}.reveal.in{opacity:1;transform:none}
+    @keyframes float{0%,100%{transform:translateY(0) rotateY(-8deg) rotateX(3deg)}50%{transform:translateY(-12px) rotateY(8deg) rotateX(-2deg)}}@keyframes orbit{to{transform:rotate(405deg)}}@keyframes orbit2{to{transform:rotateX(71deg) rotateZ(382deg)}}@keyframes twinkle{0%,100%{opacity:.3;transform:scale(.75)}50%{opacity:1;transform:scale(1.25)}}@keyframes marquee{to{transform:translateX(-50%)}}
+    .content-section{padding-top:82px}
+    .application-discord{margin-top:10px}
+    .section-tag{display:inline-block;margin-top:13px;padding:6px 10px;border:1px solid #80683b;color:#dfc782;font-size:9px;letter-spacing:.18em;text-transform:uppercase}
+    .roster-group{margin:0 0 32px}.roster-heading{display:flex;align-items:center;gap:12px;margin:0 0 15px;color:#e7d7ae;font:500 22px Georgia,serif}.roster-heading:after{content:"";height:1px;flex:1;background:linear-gradient(90deg,#7c6537,transparent)}
+    .member-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px}
+    .member-card{min-height:112px;display:flex;align-items:center;gap:14px;padding:20px;border:1px solid #4a3d25;background:linear-gradient(145deg,#171512,#0f0f0e 72%);transition:transform .25s,border-color .25s}
+    .member-card{--mx:50%;--my:50%;position:relative;overflow:hidden;isolation:isolate;transform-style:preserve-3d;transition:transform .32s cubic-bezier(.2,.8,.2,1),border-color .32s,box-shadow .32s}
+    .member-card:before{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;opacity:0;background:radial-gradient(240px circle at var(--mx) var(--my),#e2bd6842,transparent 68%);transition:opacity .3s}
+    .member-card:after{content:"";position:absolute;z-index:2;pointer-events:none;inset:-70% -45%;opacity:0;background:linear-gradient(112deg,transparent 42%,#f3d98b22 49%,#fff0bc58 50%,#f3d98b22 51%,transparent 58%);transform:translateX(-55%) rotate(8deg)}
+    .member-card:hover{transform:perspective(800px) rotateX(var(--tilt-y,0deg)) rotateY(var(--tilt-x,0deg)) translateY(-7px) scale(1.025);border-color:#d6b46d;box-shadow:0 18px 42px #0009,0 0 28px #d6b46d24}
+    .member-card:hover:before{opacity:1}
+    .member-card:hover:after{opacity:1;animation:cardShine .85s ease-out both}
+    .member-mark{transform:translateZ(24px);transition:box-shadow .3s,transform .3s,border-color .3s}
+    .member-card:hover .member-mark{transform:translateZ(34px) scale(1.07);border-color:#f0d99c;box-shadow:0 0 12px #e0bd6866,0 0 30px #d6b46d35}
+    .member-skin{transition:transform .35s cubic-bezier(.2,.8,.2,1),filter .35s}
+    .member-card:hover .member-skin{transform:scale(1.1);filter:drop-shadow(0 0 8px #f0d99c88)}
+    .member-info{transform:translateZ(15px)}
+    @keyframes cardShine{to{transform:translateX(55%) rotate(8deg);opacity:0}}
+    @media(prefers-reduced-motion:reduce){.member-card,.member-mark,.member-skin{transition:none}.member-card:hover{transform:none}.member-card:hover:after{animation:none}}
+    .member-mark{width:48px;height:48px;flex:none;position:relative;overflow:hidden;display:grid;place-items:center;border:1px solid #987a3e;border-radius:12px;background:radial-gradient(circle at 35% 28%,#554523,#15130e 70%);color:#f0d99c;font:italic 16px Georgia,serif;box-shadow:0 0 20px #d6b46d13}.member-mark .member-fallback{position:relative;z-index:0}.member-mark .member-skin{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;image-rendering:pixelated;z-index:1}
+    .member-name{display:block;color:#f0e8d7;font-weight:700;font-size:14px;overflow-wrap:anywhere}.member-role{display:block;margin-top:4px;color:#c7a85f;font-size:9px;letter-spacing:.15em;text-transform:uppercase}
+    @media(max-width:820px){.member-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media(max-width:560px){.member-grid{grid-template-columns:1fr}.member-card{min-height:92px}}
+    .portal-story{position:relative;height:150svh}.portal-hero{position:sticky;top:0;isolation:isolate;display:grid;grid-template-columns:1fr;align-items:end;height:100svh;min-height:0;overflow:hidden;perspective:1100px;perspective-origin:50% 40%;background:#08070b}
+    .portal-hero-scene{position:absolute;inset:0;z-index:0;overflow:hidden;background:#08070b}
+    .portal-hero-scene:before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(180deg,#08070b25 0%,#08070b08 34%,#08070b22 59%,#08070bd9 100%),radial-gradient(ellipse at 50% 42%,transparent 18%,#08070b48 78%)}
+    .portal-hero .portal-image{position:absolute;inset:0;filter:saturate(1.08) brightness(.88);transform:scale(1.015);transition:transform 1.1s ease,filter 1.1s ease}
+    .portal-hero:hover .portal-image{transform:scale(1.045);filter:saturate(1.16) brightness(.96)}
+    .portal-hero .portal-energy{width:clamp(110px,15vw,240px);height:clamp(150px,25vh,280px);top:40%}
+    .portal-logo-exit{position:absolute;z-index:4;left:50%;top:39%;width:clamp(130px,28vw,320px);aspect-ratio:1;transform:translate(-50%,-50%) translateY(var(--logo-y,0px)) translateZ(var(--logo-z,0px)) scale(var(--logo-scale,.56));transform-style:preserve-3d;filter:drop-shadow(0 20px 44px #000d) drop-shadow(0 0 26px #e2bd6866);pointer-events:none;will-change:transform;transition:filter .3s}
+    .portal-hero .coin-wrap{width:100%;height:100%;animation:float 6s ease-in-out infinite}
+    .portal-welcome{position:relative;z-index:5;width:min(100%,980px);margin:0 auto;padding:0 28px 45px;text-align:center}
+    .portal-welcome .eyebrow{justify-content:center;text-shadow:0 2px 16px #000}
+    .portal-welcome h1{font:500 clamp(38px,6.2vw,76px)/1 Georgia,"Times New Roman",serif;letter-spacing:-.045em;margin:14px 0 3px;color:#f4efe4;text-shadow:0 5px 30px #000,0 0 34px #e0bd6828}
+    .portal-subtitle{font:italic clamp(22px,3vw,35px)/1.2 Georgia,"Times New Roman",serif!important;color:var(--gold2)!important;letter-spacing:.02em;margin:0 0 23px!important;text-shadow:0 2px 20px #000}
+    .portal-welcome .actions{justify-content:center}
+    @media(max-width:820px){.portal-story{height:150svh}.portal-welcome{padding-bottom:36px}}
+    @media(max-width:560px){.portal-story{height:150svh}.portal-logo-exit{top:38%;width:clamp(130px,34vw,190px)}.portal-welcome{padding:0 17px 30px}.portal-welcome h1{font-size:clamp(36px,10vw,52px)}.portal-subtitle{margin-bottom:18px!important}.portal-welcome .actions{gap:8px}.portal-welcome .button{padding:12px 13px;font-size:9px}}
+    @media(prefers-reduced-motion:reduce){.portal-hero .portal-image,.portal-logo-exit,.portal-hero .coin-wrap{transition:none!important;animation:none!important}}
+    .portal-stage{position:relative;isolation:isolate;overflow:hidden;aspect-ratio:16/9;border:1px solid #8b6b36;background:#090711;box-shadow:0 24px 70px #000b,0 0 48px #852fe32b}
+    .portal-image{display:block;width:100%;height:100%;object-fit:cover;filter:saturate(1.05) brightness(.88);transform:scale(1.01);transition:transform 1.2s ease,filter 1.2s ease}
+    .portal-stage:hover .portal-image{transform:scale(1.045);filter:saturate(1.18) brightness(.97)}
+    .portal-stage:before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(180deg,#09071105 47%,#09071135 72%,#090711e8 100%),radial-gradient(ellipse at 50% 39%,transparent 20%,#09071122 74%)}
+    .portal-beam{position:absolute;z-index:2;left:50%;top:0;width:3px;height:31%;transform:translateX(-50%);pointer-events:none;background:linear-gradient(180deg,transparent,#b94aff88 32%,#f5dbff 76%,#c04cff);box-shadow:0 0 18px 5px #ba43ff;opacity:.82;animation:portal-beam 2.8s ease-in-out infinite}
+    .portal-energy{position:absolute;z-index:2;left:50%;top:39%;width:15%;height:21%;transform:translate(-50%,-50%);overflow:hidden;border-radius:48% 48% 5% 5% / 25% 25% 4% 4%;pointer-events:none;mix-blend-mode:screen;opacity:.55;background:radial-gradient(ellipse at 50% 46%,#fce5ff 0,#e786ff 13%,#c044ff 34%,#7817dc 66%,#35105b 100%);box-shadow:0 0 20px 9px #d34dff8c,0 0 65px 22px #9d27ff70;animation:portal-pulse 3.6s ease-in-out infinite}
+    .portal-energy:before{content:"";position:absolute;inset:-35%;border-radius:50%;background:repeating-conic-gradient(from 0deg at 50% 50%,#f8d8ff00 0deg,#f8d8ffbd 34deg,#9f3aff33 78deg,#f8d8ff00 125deg);mask-image:radial-gradient(ellipse at center,#000 0 38%,transparent 72%);animation:portal-spin 11s linear infinite}
+    .portal-energy:after{content:"";position:absolute;inset:18%;border-radius:50%;background:radial-gradient(ellipse,#fff 0,#f4b3ff77 22%,#9b22ff00 72%);filter:blur(5px);animation:portal-core 2s ease-in-out infinite}
+    .portal-spark{position:absolute;z-index:3;width:5px;height:5px;border-radius:50%;background:#f7dcff;box-shadow:0 0 9px 3px #d858ff;pointer-events:none;animation:portal-drift 3.4s ease-in-out infinite alternate}
+    .portal-spark.p1{left:43%;top:33%}.portal-spark.p2{left:58%;top:35%;animation-delay:.7s}.portal-spark.p3{left:40%;top:45%;animation-delay:1.3s}.portal-spark.p4{left:61%;top:43%;animation-delay:1.8s}.portal-spark.p5{left:50%;top:29%;width:3px;height:3px;animation-delay:.4s}
+    .portal-label,.portal-caption{position:absolute;z-index:4;bottom:18px;color:#eee5d5;text-transform:uppercase;letter-spacing:.17em;font-size:10px;text-shadow:0 2px 12px #000}
+    .portal-label{left:20px;display:flex;align-items:center;gap:9px}.portal-caption{right:20px;color:#d7c48f}
+    .portal-live-dot{width:7px;height:7px;border-radius:50%;background:#d36aff;box-shadow:0 0 12px #d36aff;animation:portal-core 1.8s ease-in-out infinite}
+    @keyframes portal-spin{to{transform:rotate(360deg)}}@keyframes portal-pulse{0%,100%{opacity:.43;filter:brightness(.9)}50%{opacity:.72;filter:brightness(1.35)}}@keyframes portal-core{0%,100%{opacity:.6;transform:scale(.88)}50%{opacity:1;transform:scale(1.12)}}@keyframes portal-beam{0%,100%{opacity:.55;filter:brightness(.9)}50%{opacity:1;filter:brightness(1.4)}}@keyframes portal-drift{from{transform:translate3d(-5px,5px,0) scale(.65);opacity:.35}to{transform:translate3d(8px,-9px,0) scale(1.15);opacity:1}}
+    @media(max-width:560px){.portal-label,.portal-caption{bottom:10px;font-size:8px;letter-spacing:.1em}.portal-label{left:10px}.portal-caption{right:10px}.portal-spark{width:3px;height:3px}}
+    @media(prefers-reduced-motion:reduce){.portal-image,.portal-beam,.portal-energy,.portal-energy:before,.portal-energy:after,.portal-spark,.portal-live-dot{animation:none!important;transition:none!important}}
+    .rules-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+    .rule-card,.step-card{border:1px solid #3e3524;background:linear-gradient(145deg,#171512,#0f0f0e 72%);padding:23px;position:relative;overflow:hidden}
+    .rule-card{min-height:158px}
+    .rule-card .rule-no,.step-card .step-no{font:italic 28px Georgia,serif;color:#b99a5b}
+    .rule-card h3,.step-card h3{font:500 21px Georgia,serif;color:#e7d7ae;margin:8px 0}
+    .rule-card p,.step-card p{color:#aaa49a;font-size:12px;line-height:1.8;margin:0}
+    .steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}
+    .step-card{min-height:190px}
+    .application-box{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:start;margin-top:24px;padding:25px;border:1px solid #5b492a;background:linear-gradient(120deg,#1b1710,#0e0e0d 70%)}
+    .discord-panel{display:grid;grid-template-columns:1fr minmax(280px,350px);gap:32px;align-items:center;padding:30px;border:1px solid #5b492a;background:radial-gradient(ellipse at 0 0,#a57d3218,transparent 55%),linear-gradient(120deg,#17140f,#0e0e0d 72%)}
+    .discord-copy h3{font:500 clamp(26px,3vw,38px)/1.15 Georgia,serif;color:#e7d7ae;margin:13px 0}
+    .discord-copy p{max-width:490px;color:#aaa49a;font-size:13px;line-height:1.85;margin:0 0 22px}
+    .discord-live-label{display:inline-flex;align-items:center;gap:9px;color:#cfc7b4;font-size:10px;letter-spacing:.16em;text-transform:uppercase}
+    .discord-live-dot{width:8px;height:8px;border-radius:50%;background:#55d68b;box-shadow:0 0 12px #55d68b99;animation:twinkle 2.8s ease-in-out infinite}
+    .discord-frame{display:block;width:100%;height:500px;border:1px solid #514329;border-radius:8px;background:#090909;box-shadow:0 15px 40px #0008}
+    .discord-join{margin-top:15px}
+    .twitch-panel{display:grid;grid-template-columns:minmax(240px,.7fr) minmax(400px,1.3fr);gap:32px;align-items:center;padding:30px;border:1px solid #593d75;background:radial-gradient(ellipse at 100% 0,#914bd51c,transparent 48%),linear-gradient(120deg,#17111d,#0e0d10 72%)}
+    .twitch-copy h3{font:500 clamp(26px,3vw,38px)/1.15 Georgia,serif;color:#e4d1f6;margin:13px 0}
+    .twitch-copy p{max-width:430px;color:#aaa0b3;font-size:13px;line-height:1.85;margin:0 0 22px}
+    .twitch-channel-label{display:inline-flex;align-items:center;gap:9px;color:#d9c8e9;font-size:10px;letter-spacing:.16em;text-transform:uppercase}
+    .twitch-channel-dot{width:8px;height:8px;border-radius:50%;background:#a970e8;box-shadow:0 0 12px #a970e899}
+    .twitch-frame-wrap{position:relative;aspect-ratio:16/9;min-height:300px;overflow:hidden;border:1px solid #654589;border-radius:8px;background:#08070a;box-shadow:0 15px 40px #0009,0 0 35px #8f48ce24}
+    .twitch-frame{position:absolute;inset:0;width:100%;height:100%;border:0}
+    .twitch-link{margin-top:15px}
+    @media(max-width:820px){.discord-panel{grid-template-columns:1fr;gap:24px}.discord-copy{text-align:center}.discord-copy p{margin-left:auto;margin-right:auto}.discord-live-label{justify-content:center}.discord-frame{max-width:350px;margin:auto}.twitch-panel{grid-template-columns:1fr;gap:24px}.twitch-copy{text-align:center}.twitch-copy p{margin-left:auto;margin-right:auto}.twitch-channel-label{justify-content:center}}
+    @media(max-width:560px){.discord-panel{padding:22px 16px}.discord-frame{height:480px}.twitch-panel{padding:22px 16px}.twitch-frame-wrap{min-height:225px}}
+    @media(max-width:820px){.discord-panel{grid-template-columns:1fr;gap:24px}.discord-copy{text-align:center}.discord-copy p{margin-left:auto;margin-right:auto}.discord-live-label{justify-content:center}.discord-frame{max-width:350px;margin:auto}}
+    @media(max-width:560px){.discord-panel{padding:22px 16px}.discord-frame{height:480px}}
+    .application-box h3{font:500 24px Georgia,serif;color:#e7d7ae;margin:0 0 8px}
+    .application-box p{color:#aaa49a;font-size:12px;line-height:1.8;margin:0}
+    .application-template{white-space:pre-wrap;border:1px solid #4a3d25;background:#0b0b0a;color:#d7ceb9;padding:17px;font:12px/1.8 ui-monospace,SFMono-Regular,Consolas,monospace}
+    .copy-row{display:flex;align-items:center;gap:12px;margin-top:12px}
+    .copy-status{min-height:1em;color:#cbb574;font-size:11px}
+    @media(max-width:820px){.rules-grid{grid-template-columns:1fr}.steps{grid-template-columns:1fr}.application-box{grid-template-columns:1fr}}
+    @media(max-width:820px){.hero{grid-template-columns:1fr;min-height:auto;padding-top:76px}.hero-copy{text-align:center}.hero-copy p{margin-left:auto;margin-right:auto}.eyebrow,.actions{justify-content:center}.hero-note{text-align:center}.sigil-stage{height:430px;grid-row:1}.coin-wrap{width:250px;height:250px}.sigil-stage:before{width:350px;height:350px}.sigil-stage:after{width:290px;height:290px}.orbit-mark{width:395px;height:395px}.coin-floor{width:300px}.pillars{grid-template-columns:1fr}.pillar{min-height:185px}.about-grid{grid-template-columns:1fr;gap:15px}.about-mark{min-height:290px}.about-copy{text-align:center}.about-copy h2{text-align:center}.about-list{max-width:480px;margin:22px auto 0;text-align:left}.section{padding:76px 0}.closing-card{padding:29px 24px}}
+    @media(max-width:560px){.wrap{padding:0 17px}.top{height:70px}.nav{gap:0}.nav>a:not(.nav-cta){display:none}.hero{padding-top:50px;gap:2px}.sigil-stage{height:340px}.coin-wrap{width:207px;height:207px}.coin-inner{inset:14px}.sigil-stage:before{width:286px;height:286px}.sigil-stage:after{width:240px;height:240px}.orbit-mark{width:320px;height:320px}.coin-floor{width:255px;bottom:4px}.sigil-caption{bottom:-8px;font-size:8px}.hero-copy h1{font-size:59px}.hero-copy p{font-size:14px}.section{padding:65px 0}.section-head{margin-bottom:28px}.manifesto{padding:43px 20px}.about-mark{min-height:240px}.about-mark:before{width:230px;height:230px}.about-mark:after{width:260px;height:260px}.about-mark img{width:130px;height:130px}.about-list{grid-template-columns:1fr 1fr}.closing{padding-bottom:70px}.closing-card{display:block;text-align:center}.closing-card .button{margin-top:19px}.footer{flex-direction:column;text-align:center}}
+    .nav-toggle{display:none}
+    @media(max-width:820px){.top{position:relative;z-index:20;height:72px}.nav-toggle{display:inline-flex;align-items:center;gap:8px;padding:9px 12px;border:1px solid #8c703d;border-radius:4px;background:#15120c;color:#f0d99c;font:700 11px/1 Inter,ui-sans-serif,system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;cursor:pointer}.nav-toggle-icon{font-size:16px;line-height:1}.nav{display:none;position:absolute;z-index:40;top:calc(100% - 1px);left:17px;right:17px;flex-direction:column;align-items:stretch;gap:0;padding:8px;border:1px solid #6e5934;border-radius:4px;background:linear-gradient(145deg,#19160f,#0c0c0b);box-shadow:0 16px 36px #000c}.nav.is-open{display:flex}.nav>a:not(.nav-cta){display:flex;align-items:center;padding:13px 12px;border-bottom:1px solid #ffffff12;color:#e5dbc5;font-size:12px}.nav>a:not(.nav-cta):last-of-type{border-bottom:0}.nav .nav-cta{display:flex;justify-content:center;margin-top:7px;padding:12px}}
+    @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+      .portal-logo-exit{cursor:pointer;pointer-events:auto;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+    .portal-logo-exit *{user-select:none;-webkit-user-select:none;-webkit-user-drag:none;user-drag:none}
+    .portal-logo-exit img{pointer-events:none;-webkit-user-drag:none}
+    .portal-logo-exit:after{content:"";position:absolute;z-index:10;inset:-10px;border:2px solid #e8c875;border-radius:50%;box-shadow:0 0 0 1px #1a1305,0 0 22px #e2bd6866,inset 0 0 15px #e2bd6820;opacity:0;transform:scale(.92);pointer-events:none;transition:opacity .2s ease,transform .2s ease}
+    .portal-logo-exit:hover,.portal-logo-exit:focus-visible{outline:2px solid #f0d99c;outline-offset:10px;border-radius:50%;filter:drop-shadow(0 20px 44px #000d) drop-shadow(0 0 36px #f0d99c99)}
+    .portal-logo-exit:focus-visible{outline:2px solid #e8c875;outline-offset:8px;border-radius:50%}
+    .harry-overlay[hidden]{display:none}
+    .harry-overlay{position:fixed;inset:0;z-index:30;display:grid;place-items:center;padding:22px;background:#05030bd9;backdrop-filter:blur(9px);animation:harry-fade .25s ease-out}
+    .harry-dialog{position:relative;width:min(100%,500px);padding:34px 30px 30px;text-align:center;border:1px solid #a66bd0;background:radial-gradient(ellipse at 50% 0,#853cc72a,transparent 55%),linear-gradient(145deg,#18101f,#0b0a0e 74%);box-shadow:0 25px 90px #000b,0 0 45px #9d4dd234}
+    .harry-close{position:absolute;top:10px;right:13px;width:38px;height:38px;border:1px solid #705184;background:#17101e;color:#ead9f6;font-size:25px;cursor:pointer}
+    .harry-kicker{color:#c9a2e8;font-size:9px;font-weight:700;letter-spacing:.24em;text-transform:uppercase}
+    .harry-dialog h2{margin:10px 0 8px;color:#f2e8f8;font:500 clamp(27px,6vw,38px)/1.12 Georgia,serif}
+    .harry-dialog p{margin:0 auto 19px;max-width:370px;color:#bdb2c5;font-size:13px;line-height:1.75}
+    .harry-scene{position:relative;width:180px;height:150px;margin:6px auto 14px;image-rendering:pixelated;animation:harry-bob 1.7s steps(2,end) infinite}
+    .harry-shadow{position:absolute;left:28px;right:22px;bottom:7px;height:16px;background:#0008;border-radius:50%;filter:blur(3px)}
+    .harry-wool{position:absolute;left:20px;top:37px;width:120px;height:78px;border:5px solid #ded8ce;background-color:#f6f1e8;background-image:linear-gradient(90deg,transparent 48%,#ddd6cb 49%,#ddd6cb 52%,transparent 53%),linear-gradient(0deg,transparent 48%,#e4ded4 49%,#e4ded4 52%,transparent 53%);box-shadow:inset -9px -8px 0 #d8d0c6,0 0 26px #dac4ef33}
+    .harry-head{position:absolute;left:125px;top:48px;width:44px;height:49px;border:5px solid #534b53;background:#837981;box-shadow:inset -7px -5px 0 #645b64}
+    .harry-ear{position:absolute;top:-9px;width:11px;height:13px;background:#776d75;border:2px solid #534b53}
+    .harry-ear.left{left:-8px}.harry-ear.right{right:-8px}
+    .harry-eye{position:absolute;top:14px;width:6px;height:6px;background:#f3eced;box-shadow:inset -2px -1px 0 #241e2a}
+    .harry-eye.left{left:7px}.harry-eye.right{right:7px}
+    .harry-muzzle{position:absolute;left:9px;bottom:3px;width:17px;height:12px;background:#ba8794;box-shadow:inset -4px -3px 0 #976976}
+    .harry-leg{position:absolute;top:108px;width:18px;height:27px;background:#7c747b;border:3px solid #514a52;box-shadow:inset -4px 0 #655d64}
+    .harry-leg.l1{left:34px}.harry-leg.l2{left:65px}.harry-leg.l3{left:103px}.harry-leg.l4{left:130px}
+    @keyframes harry-bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+    @keyframes harry-fade{from{opacity:0}to{opacity:1}}
+    @media(prefers-reduced-motion:reduce){.harry-scene,.harry-overlay{animation:none}}
+  
+    /* Mobile usability */
+    @media(max-width:820px){
+      .wrap{padding-inline:max(18px,env(safe-area-inset-left)) max(18px,env(safe-area-inset-right))}.top{position:sticky;top:0;background:#0c0b09f5;height:auto;min-height:72px;padding-top:env(safe-area-inset-top);gap:10px}.brand{min-width:0;gap:8px}.brand b{font-size:clamp(11px,3vw,16px)}.nav-toggle{min-height:44px;flex-shrink:0}.nav{max-height:70dvh;overflow-y:auto;overscroll-behavior:contain}.nav>a:not(.nav-cta),.nav .nav-cta{min-height:48px;font-size:14px}.button{min-height:48px;font-size:12px;white-space:normal;text-align:center}.section[id],.closing[id]{scroll-margin-top:100px}.section.wrap{padding-inline:max(18px,env(safe-area-inset-left)) max(18px,env(safe-area-inset-right))}.section-head p,.pillar p,.about-copy p,.warp-panel-copy>p{font-size:15px;line-height:1.65}.member-card,.member-info,.application-box>div,.discord-panel>*,.twitch-panel>*{min-width:0}.member-name,.application-template{overflow-wrap:anywhere}.application-template{white-space:pre-wrap;font-size:14px}.discord-frame,.twitch-frame{width:100%;max-width:100%}.twitch-frame-wrap{min-width:0;min-height:0;aspect-ratio:16/9}.footer{padding-bottom:max(24px,env(safe-area-inset-bottom))}.harry-dialog{max-height:85dvh;overflow:auto}.grain{display:none}.reveal{opacity:1;transform:none;transition:none}
+    }
+    @media(max-width:560px){.portal-story{height:auto}.portal-hero{position:relative;height:auto;min-height: min(760px,100svh);padding-top:220px}.portal-welcome{padding:0 18px 38px}.portal-welcome .button{min-height:48px;font-size:11px}.portal-welcome .actions,.actions{display:grid;grid-template-columns:1fr;width:100%}.portal-welcome h1,.hero-copy h1{font-size:clamp(38px,11vw,59px)}.section.wrap{padding-block:48px}.warp-command{flex-wrap:wrap}.warp-command code{margin-left:auto}.plot-photo{min-height:0}.about-list{grid-template-columns:1fr}.application-box{padding:18px}.copy-row{flex-wrap:wrap}.copy-row .button{width:100%}.closing-card .button{width:100%}}
+    @media(max-width:820px) and (pointer:coarse){.button:hover,.member-card:hover,.plot-photo:hover,.pillar:hover{transform:none}.portal-spark,.warp-star,.orbit-mark,.ticker-track{animation:none}}
+
+    /* Responsive desktop and tablet refinement */
+    @media(min-width:821px){.top{gap:16px}.nav{gap:clamp(10px,1.7vw,28px);flex-wrap:wrap;justify-content:flex-end}.brand{flex-shrink:0}.nav a{min-height:44px;display:inline-flex;align-items:center}.section.wrap{padding-inline:28px}.member-card,.member-info,.application-box>div,.discord-panel>*,.twitch-panel>*{min-width:0}.member-name,.application-template{overflow-wrap:anywhere}.application-template{white-space:pre-wrap}.twitch-frame-wrap{min-height:0}.discord-frame,.twitch-frame{max-width:100%}}
+    @media(min-width:821px) and (max-width:1100px){.member-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.top{height:auto;min-height:82px;padding-block:12px}.nav{font-size:12px}.nav .nav-cta{padding:8px}.about-grid{gap:24px}.section{padding-block:76px}}
+    @media(min-width:1440px){:root{--max:1320px}.section-head p,.about-copy p,.pillar p{font-size:15px}.nav{font-size:13px}.plot-photo{min-height:280px}}
+    @media(min-width:561px) and (max-width:820px){.pillars,.rules-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.plot-gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.plot-photo{min-height:0}.portal-welcome .button{min-height:48px}}
+    @media(max-height:550px) and (orientation:landscape){.portal-story{height:auto}.portal-hero{position:relative;height:auto;min-height:540px;padding-top:230px}.portal-welcome{padding-bottom:32px}}
+    :focus-visible{outline:2px solid var(--gold2);outline-offset:3px}
+</style>
+<link rel="stylesheet" href="black-gold.css"><link rel="stylesheet" href="cinematic.css?v=clan-dark"><link rel="icon" type="image/webp" href="/assets/lte-logo.webp?v=lte-icon-1">
+<style>
+    .portal-trailer{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none;opacity:0;transition:opacity .55s ease}
+    .portal-trailer.is-playing{opacity:1}
+    .portal-hero-scene:before{background:linear-gradient(180deg,#08070b14 15%,#08070b54 50%,#08070be8 100%)}
+    .trailer-controls{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:12px}
+    .trailer-controls button{padding:7px 12px;color:#f5dc9b;background:#141219e8;border:1px solid #8e7440;cursor:pointer}
+  </style>
+<style>.portal-hero .portal-energy{display:none}.portal-hero .portal-logo-exit,.portal-hero .portal-logo-exit:hover,.portal-hero .portal-logo-exit:focus-visible,.portal-hero .coin-inner img{filter:none}.portal-hero .portal-logo-exit:after,.portal-hero .coin-inner:before{box-shadow:none}</style>
+<style>/*! tailwindcss v4.3.5 | MIT License | https://tailwindcss.com */@layer properties{@supports (((-webkit-hyphens:none)) and (not (margin-trim:block))) or ((-moz-orient:inline) and (not (color:rgb(from red r g b)))){*,:before,:after,::backdrop{--tw-blur:initial;--tw-brightness:initial;--tw-contrast:initial;--tw-grayscale:initial;--tw-hue-rotate:initial;--tw-invert:initial;--tw-opacity:initial;--tw-saturate:initial;--tw-sepia:initial;--tw-drop-shadow:initial;--tw-drop-shadow-color:initial;--tw-drop-shadow-alpha:100%;--tw-drop-shadow-size:initial;--tw-ease:initial}}}@layer theme{:root,:host{--ease-out:cubic-bezier(0, 0, .2, 1);--ease-in-out:cubic-bezier(.4, 0, .2, 1)}}@layer base,components;@layer utilities{.\!visible{visibility:visible!important}.visible{visibility:visible}.relative{position:relative}.z-\[1\]{z-index:1}.hidden{display:none}.min-w-0{min-width:0}.resize{resize:both}.filter{filter:var(--tw-blur, ) var(--tw-brightness, ) var(--tw-contrast, ) var(--tw-grayscale, ) var(--tw-hue-rotate, ) var(--tw-invert, ) var(--tw-saturate, ) var(--tw-sepia, ) var(--tw-drop-shadow, )}.ease-in-out{--tw-ease:var(--ease-in-out);transition-timing-function:var(--ease-in-out)}.ease-out{--tw-ease:var(--ease-out);transition-timing-function:var(--ease-out)}}@property --tw-blur{syntax:"*";inherits:false}@property --tw-brightness{syntax:"*";inherits:false}@property --tw-contrast{syntax:"*";inherits:false}@property --tw-grayscale{syntax:"*";inherits:false}@property --tw-hue-rotate{syntax:"*";inherits:false}@property --tw-invert{syntax:"*";inherits:false}@property --tw-opacity{syntax:"*";inherits:false}@property --tw-saturate{syntax:"*";inherits:false}@property --tw-sepia{syntax:"*";inherits:false}@property --tw-drop-shadow{syntax:"*";inherits:false}@property --tw-drop-shadow-color{syntax:"*";inherits:false}@property --tw-drop-shadow-alpha{syntax:"<percentage>";inherits:false;initial-value:100%}@property --tw-drop-shadow-size{syntax:"*";inherits:false}@property --tw-ease{syntax:"*";inherits:false}
+</style></head> <body> 
+  <div class="ambient" aria-hidden="true"></div><div class="grain" aria-hidden="true"></div>
+  <header class="top wrap"><a class="brand" href="#start" aria-label="LTE Startseite"><img src="assets/lte-logo.webp?v=3" alt=""><b>LOW TEMPO ELITE</b></a><button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-navigation" aria-label="Menü öffnen"><span class="nav-toggle-icon" aria-hidden="true">☰</span><span class="nav-toggle-label">Menü</span></button><nav id="main-navigation" class="nav" aria-label="Hauptnavigation"><a href="#gemeinschaft">Gemeinschaft</a><a href="#mitglieder">Mitglieder</a><a href="#regelwerk">Regelwerk</a><a href="#bewerbung">Bewerbung</a><a href="#discord">Discord</a><a href="#twitch">Streamer</a><a class="nav-cta" href="lager.html">Lagerverwaltung&nbsp; ↗</a></nav></header>
+  <main id="start">
+    <div class="portal-story" id="portal-story">
+    <section class="portal-hero" id="portal">
+      <div class="portal-hero-scene">
+        <img class="portal-image" src="assets/lte-portal.webp" alt="Das violett leuchtende Portal auf dem LTE-Clanplot" fetchpriority="high" decoding="async">
+        <video class="portal-trailer" src="assets/lte-plot-trailer-instrumental.mp4?v=instrumental" muted playsinline preload="none" aria-hidden="true"></video>
+        <div class="portal-beam" aria-hidden="true"></div>
+        <div class="portal-energy" aria-hidden="true"></div>
+        <span class="portal-spark p1" aria-hidden="true"></span><span class="portal-spark p2" aria-hidden="true"></span><span class="portal-spark p3" aria-hidden="true"></span><span class="portal-spark p4" aria-hidden="true"></span><span class="portal-spark p5" aria-hidden="true"></span>
+      </div>
+      <div class="portal-logo-exit" id="portal-scroll-logo" role="button" tabindex="0" aria-label="LTE-Logo. Dreimal aktivieren, um Harry zu finden" title="Dreimal anklicken für eine Überraschung">
+        <div class="coin-wrap portal-coin"><div class="coin-inner"><img src="assets/lte-logo.webp?v=3" alt="LTE — Low Tempo Elite"></div></div>
+      </div>
+      <div class="portal-welcome reveal">
+        <div class="eyebrow">Minecraft-Clan auf OPSUCHT · Citybuild CB5</div>
+        <h1>Willkommen bei LTE</h1>
+        <p class="portal-subtitle">— Low Tempo Elite!</p>
+        <div class="actions"><a class="button" href="#gemeinschaft">Clan entdecken <span>↘</span></a><a class="button button-quiet" href="#discord">Zum Discord</a></div>
+        <div class="trailer-controls" id="plot-trailer" aria-label="Trailer steuern"><button id="trailer-play" type="button" aria-label="Automatischer Trailer" aria-pressed="false">Automatischer Trailer: <span>aus</span></button><button id="trailer-sound" type="button" hidden>Ton einschalten</button></div>
+      </div>
+    </section>
+    </div>
+
+    <section class="warp-access wrap reveal" id="plotzugang" aria-labelledby="plotzugang-title">
+      <div class="warp-panel">
+        <div class="warp-panel-copy">
+          <div class="warp-kicker"><span class="warp-live" aria-hidden="true"></span> Clanplot // Direktanreise</div>
+          <h2 id="plotzugang-title">Ein Befehl.<br><em>Ein Sprung zum Portal.</em></h2>
+          <p>Wechsle auf dem OPSucht-Netzwerk zu <strong>CB5</strong> und gib den Befehl im Chat ein. Der Teleport bringt dich direkt zum Portal unseres Clanplots.</p>
+          <div class="warp-target"><span>SERVER <b>OPSUCHT</b></span><span>CHANNEL <b>CB5</b></span><span>ZIEL <b>LTE-PORTAL</b></span></div>
+          <button class="warp-command" id="copy-warp-command" type="button" aria-label="Befehl /sw LTE kopieren">
+            <span class="warp-command-label">Teleport-Befehl</span><code>/sw LTE</code><span class="warp-copy-icon" aria-hidden="true">⧉</span>
+          </button>
+          <span class="warp-copy-status" id="warp-copy-status" aria-live="polite">Klicke auf den Befehl, um ihn zu kopieren.</span>
+        </div>
+        <div class="warp-visual" aria-hidden="true">
+          <span class="warp-star s1">✦</span><span class="warp-star s2">✧</span><span class="warp-star s3">✦</span><span class="warp-star s4">✧</span>
+          <div class="warp-ring"></div><img class="warp-portal-thumb" src="assets/lte-portal.webp" alt="LTE-Portal" loading="lazy" decoding="async"><span class="warp-portal-tag">Ziel erreicht // LTE Portal</span>
+        </div>
+      </div>
+    </section>
+    <section class="plot-gallery wrap" id="plot-galerie" aria-labelledby="plot-gallery-title">
+      <div class="plot-gallery-head reveal">
+        <div class="plot-gallery-kicker">Einblicke in unseren Clanplot</div>
+        <h2 id="plot-gallery-title">Hinter dem Portal wartet unsere Welt.</h2>
+        <p>Vom Wasserfall und Steg bis zu unseren Bauwerken: Hier siehst du echte Eindrücke vom LTE-Plot.</p>
+      </div>
+      <div class="plot-gallery-grid">
+        <figure class="plot-photo reveal">
+          <img src="assets/lte-plot-water.webp" alt="Spieler auf einem Steg am Wasserbereich des LTE-Clanplots" width="1800" height="926" loading="lazy" decoding="async">
+          <figcaption><span class="plot-photo-tag">01 // Am Wasser</span><h3>Steg &amp; Wasserfall</h3></figcaption>
+        </figure>
+        <figure class="plot-photo reveal">
+          <img src="assets/lte-fox-statue.webp" alt="Große rote Fuchsstatue auf einer dunklen Plattform im Clanplot" width="1669" height="1200" loading="lazy" decoding="async">
+          <figcaption><span class="plot-photo-tag">02 // Wahrzeichen</span><h3>Der Fuchs</h3></figcaption>
+        </figure>
+        <figure class="plot-photo reveal">
+          <img src="assets/lte-plot-shop.webp" alt="Innenraum des LTE-Clanverleihs mit ausgestellten Items" width="1800" height="923" loading="lazy" decoding="async">
+          <figcaption><span class="plot-photo-tag">03 // Clanverleih</span><h3>Unser Clanverleih</h3></figcaption>
+        </figure>
+        <figure class="plot-photo reveal">
+          <img src="assets/lte-plot-hall.webp" alt="Innenansicht des LTE-Museums auf dem Clanplot mit rotem Mittelweg und großer weißer Bauform" width="1800" height="886" loading="lazy" decoding="async">
+          <figcaption><span class="plot-photo-tag">04 // Museum</span><h3>Das Museum</h3></figcaption>
+        </figure>
+      </div>
+    </section>
+    <div class="ticker" aria-hidden="true"><div class="ticker-track"><span>LOW TEMPO ELITE</span><i>✦</i><span>GEMEINSAM SPIELEN</span><i>✦</i><span>GEMEINSAM BAUEN</span><i>✦</i><span>LOW TEMPO ELITE</span><i>✦</i><span>GEMEINSAM SPIELEN</span><i>✦</i><span>GEMEINSAM BAUEN</span><i>✦</i><span>LOW TEMPO ELITE</span><i>✦</i><span>GEMEINSAM SPIELEN</span><i>✦</i><span>GEMEINSAM BAUEN</span><i>✦</i><span>LOW TEMPO ELITE</span><i>✦</i><span>GEMEINSAM SPIELEN</span><i>✦</i><span>GEMEINSAM BAUEN</span><i>✦</i></div></div>
+    <section class="section wrap" id="gemeinschaft"><div class="section-head reveal"><div class="kicker">Was uns verbindet</div><h2>Zusammen ist mehr drin.</h2><p>LTE steht für gemeinsame Zeit im Spiel: vom ersten Gedanken bis zum fertigen Projekt auf dem Plot.</p></div><div class="pillars"><article class="pillar reveal"><div class="pillar-no">I</div><h3>Citybuild mit Ideen</h3><p>Eigene Projekte, besondere Orte und immer neue Dinge zum Entdecken — Block für Block.</p></article><article class="pillar reveal"><div class="pillar-no">II</div><h3>Gemeinsam statt allein</h3><p>Zusammen spielen, sich gegenseitig helfen und Erfolge als Clan teilen.</p></article><article class="pillar reveal"><div class="pillar-no">III</div><h3>Im eigenen Tempo</h3><p>Kein Stress um den nächsten Schritt. Wir genießen das Spiel und machen etwas daraus.</p></article></div></section>
+    <section class="section wrap" style="padding-top:0"><div class="manifesto reveal"><blockquote>„Große Projekte beginnen mit einem Block — und werden besser, wenn man sie <em>gemeinsam baut.</em>“</blockquote><p>Low Tempo Elite · Gemeinsam im Spiel</p></div></section>
+     <section class="section wrap content-section" id="mitglieder"> <div class="section-head reveal"> <div class="kicker">Die Gesichter von LTE</div> <h2>Unsere Clancrew.</h2> <p>Lerne die Spieler hinter Low Tempo Elite kennen — geordnet nach Leitung, Team, Mitgliedern und Probys.</p> </div> <div class="roster-group reveal"> <h3 class="roster-heading">Clanleitung</h3>  <div class="member-grid"> <article class="member-card"> <span class="member-mark" aria-hidden="true" title="Minecraft-Skin: WuchiTV"> <span class="member-fallback">WU</span> <img class="member-skin" src="https://mc-heads.net/avatar/WuchiTV/96.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.hidden=true"> </span> <div class="member-info relative z-[1] min-w-0"> <span class="member-name">WuchiTV</span> <span class="member-role">LTE-Owner</span> </div> </article><article class="member-card"> <span class="member-mark" aria-hidden="true" title="Minecraft-Skin: Hantox"> <span class="member-fallback">HA</span> <img class="member-skin" src="https://mc-heads.net/avatar/Hantox/96.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.hidden=true"> </span> <div class="member-info relative z-[1] min-w-0"> <span class="member-name">Hantox</span> <span class="member-role">LTE Co-Owner</span> </div> </article><article class="member-card"> <span class="member-mark" aria-hidden="true" title="Minecraft-Skin: JWB06"> <span class="member-fallback">JW</span> <img class="member-skin" src="https://mc-heads.net/avatar/JWB06/96.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.hidden=true"> </span> <div class="member-info relative z-[1] min-w-0"> <span class="member-name">JWB06</span> <span class="member-role">LTE Co-Owner</span> </div> </article> </div> </div><div class="roster-group reveal"> <h3 class="roster-heading">Team</h3>  <div class="member-grid"> <article class="member-card"> <span class="member-mark" aria-hidden="true" title="Minecraft-Skin: xKEKS03x"> <span class="member-fallback">xK</span> <img class="member-skin" src="https://mc-heads.net/avatar/xKEKS03x/96.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.hidden=true"> </span> <div class="member-info relative z-[1] min-w-0"> <span class="member-name">xKEKS03x</span> <span class="member-role">Team</span> </div> </article> </div> </div><div class="roster-group reveal"> <h3 class="roster-heading">Mitglieder</h3>  <div class="member-grid"> <article class="member-card"> <span class="member-mark" aria-hidden="true" title="Minecraft-Skin: BlueN8Bear"> <span class="member-fallback">B8</span> <img class="member-skin" src="https://mc-heads.net/avatar/BlueN8Bear/96.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.hidden=true"> </span> <div class="member-info relative z-[1] min-w-0"> <span class="member-name">BlueN8Bear</span> <span class="member-role">Member</span> </div> </article><article class="member-card"> <span class="member-mark" aria-hidden="true" title="Minecraft-Skin: .Eric58149"> <span class="member-fallback">ER</span> <img class="member-skin" src="https://api.mcheads.org/head/.Eric58149/96" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.hidden=true"> </span> <div class="member-info relative z-[1] min-w-0"> <span class="member-name">.Eric58149</span> <span class="member-role">Member</span> </div> </article><article class="member-card"> <span class="member-mark" aria-hidden="true" title="Minecraft-Skin: .SealedTuba08676"> <span class="member-fallback">ST</span> <img class="member-skin" src="https://api.mcheads.org/head/.SealedTuba08676/96" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.hidden=true"> </span> <div class="member-info relative z-[1] min-w-0"> <span class="member-name">.SealedTuba08676</span> <span class="member-role">Member</span> </div> </article><article class="member-card"> <span class="member-mark" aria-hidden="true" title="Minecraft-Skin: Thilo277"> <span class="member-fallback">TH</span> <img class="member-skin" src="https://mc-heads.net/avatar/Thilo277/96.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.hidden=true"> </span> <div class="member-info relative z-[1] min-w-0"> <span class="member-name">Thilo277</span> <span class="member-role">Member</span> </div> </article><article class="member-card"> <span class="member-mark" aria-hidden="true" title="Minecraft-Skin: Vollkorncelina"> <span class="member-fallback">VC</span> <img class="member-skin" src="https://mc-heads.net/avatar/Vollkorncelina/96.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.hidden=true"> </span> <div class="member-info relative z-[1] min-w-0"> <span class="member-name">Vollkorncelina</span> <span class="member-role">Member</span> </div> </article> </div> </div><div class="roster-group reveal"> <h3 class="roster-heading">Proby</h3> <p>Mitglieder auf Probezeit.</p> <div class="member-grid"> <article class="member-card"> <span class="member-mark" aria-hidden="true" title="Minecraft-Skin: BratoricoKunYT"> <span class="member-fallback">BR</span> <img class="member-skin" src="https://mc-heads.net/avatar/BratoricoKunYT/96.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.hidden=true"> </span> <div class="member-info relative z-[1] min-w-0"> <span class="member-name">BratoricoKunYT</span> <span class="member-role">Proby</span> </div> </article><article class="member-card"> <span class="member-mark" aria-hidden="true" title="Minecraft-Skin: Inkorrekt_"> <span class="member-fallback">IN</span> <img class="member-skin" src="https://mc-heads.net/avatar/Inkorrekt_/96.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.hidden=true"> </span> <div class="member-info relative z-[1] min-w-0"> <span class="member-name">Inkorrekt_</span> <span class="member-role">Proby</span> </div> </article><article class="member-card"> <span class="member-mark" aria-hidden="true" title="Minecraft-Skin: LePaul"> <span class="member-fallback">LP</span> <img class="member-skin" src="https://mc-heads.net/avatar/LePaul/96.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.hidden=true"> </span> <div class="member-info relative z-[1] min-w-0"> <span class="member-name">LePaul</span> <span class="member-role">Proby</span> </div> </article> </div> </div> </section> 
+
+    <section class="section wrap content-section" id="discord">
+      <div class="section-head reveal">
+        <div class="kicker">Live aus unserer Community</div>
+        <h2>LTE auf Discord.</h2>
+        <p>Schau vorbei und sieh, wer gerade in unserem Discord-Server online ist.</p>
+      </div>
+      <div class="discord-panel reveal">
+        <div class="discord-copy">
+          <div class="discord-live-label"><span class="discord-live-dot" aria-hidden="true"></span> Serverstatus live</div>
+          <h3>Gerade jemand da?</h3>
+          <p>Im Discord-Widget siehst du den Server und die aktuell online angezeigten Mitglieder. Komm dazu und spiel mit uns.</p>
+          <a class="button discord-join" href="https://discord.gg/CFQWwkVNCM" target="_blank" rel="noopener noreferrer">LTE Discord beitreten ↗</a>
+        </div>
+        <iframe class="discord-frame" src="https://discord.com/widget?id=1499709298006032435&amp;theme=dark" title="LTE Discord — online sichtbare Mitglieder" allowtransparency="true" frameborder="0" loading="lazy" sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts">Dein Browser kann das Discord-Widget nicht anzeigen.</iframe>
+      </div>
+    </section>
+
+    <section class="section wrap content-section" id="twitch">
+      <div class="section-head reveal">
+        <div class="kicker">LTE auf Twitch</div>
+        <h2>WuchiTV live auf Twitch.</h2>
+        <p>Wenn WuchiTV streamt, kannst du hier direkt einschalten. Ist gerade kein Stream online, findest du den Kanal über den Twitch-Link.</p>
+      </div>
+      <div class="twitch-panel reveal">
+        <div class="twitch-copy">
+          <div class="twitch-channel-label"><span class="twitch-channel-dot" aria-hidden="true"></span> Twitch-Kanal // WuchiTV</div>
+          <h3>Schau live vorbei.</h3>
+          <p>Erlebe die Minecraft-Momente von WuchiTV direkt auf der LTE-Clanwebsite.</p>
+          <a class="button twitch-link" href="https://www.twitch.tv/WuchiTV" target="_blank" rel="noopener noreferrer">WuchiTV auf Twitch öffnen ↗</a>
+        </div>
+        <div class="twitch-frame-wrap">
+          <iframe class="twitch-frame" src="https://player.twitch.tv/?channel=WuchiTV&amp;parent=luisha806.github.io&amp;parent=lte-lowtempoelite.de&amp;autoplay=false&amp;muted=true" title="Twitch-Livestream von WuchiTV" allowfullscreen loading="lazy" referrerpolicy="origin"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap content-section" id="regelwerk">
+      <div class="section-head reveal">
+        <div class="kicker">Miteinander spielen</div>
+        <h2>Unser Regelwerk.</h2>
+        <p>Ein erster Entwurf für ein faires, entspanntes Miteinander bei LTE. Die Regeln gelten erst nach Abstimmung im Clan.</p>
+        <span class="section-tag">Entwurf zur Abstimmung</span>
+      </div>
+      <div class="rules-grid">
+        <article class="rule-card reveal"><div class="rule-no">01</div><h3>Respekt bleibt Pflicht</h3><p>Wir sprechen freundlich miteinander. Beleidigungen, Mobbing und diskriminierendes Verhalten haben bei LTE keinen Platz.</p></article>
+        <article class="rule-card reveal"><div class="rule-no">02</div><h3>Serverregeln gelten</h3><p>Alle halten sich an die Regeln des jeweiligen Servers. Cheats, Exploits oder unerlaubte Vorteile nutzen wir nicht.</p></article>
+        <article class="rule-card reveal"><div class="rule-no">03</div><h3>Eigentum respektieren</h3><p>Wir nehmen keine Items, verändern keine fremden Bauten und betreten keine geschützten Bereiche ohne Erlaubnis.</p></article>
+        <article class="rule-card reveal"><div class="rule-no">04</div><h3>Fair handeln</h3><p>Absprachen zu Handel, Verleih und gemeinsamen Projekten halten wir ein. Wenn etwas schiefläuft, klären wir es offen.</p></article>
+        <article class="rule-card reveal"><div class="rule-no">05</div><h3>Konflikte ruhig klären</h3><p>Bei Streit suchen wir zuerst das direkte Gespräch. Wenn nötig, bitten wir die Clanleitung um Unterstützung.</p></article>
+        <article class="rule-card reveal"><div class="rule-no">06</div><h3>Privates bleibt privat</h3><p>Wir veröffentlichen keine persönlichen Daten und fragen niemanden nach Passwörtern oder Zugangscodes.</p></article>
+      </div>
+    </section>
+
+    <section class="section wrap content-section" id="bewerbung">
+      <div class="section-head reveal">
+        <div class="kicker">Werde Teil des Clans</div>
+        <h2>So läuft eine Bewerbung.</h2>
+        <p>Ein einfacher Ablauf, damit du weißt, was dich erwartet.</p>
+      </div>
+      <div class="steps">
+        <article class="step-card reveal"><div class="step-no">01</div><h3>Regeln ansehen</h3><p>Lies den Regelentwurf und überlege, ob die entspannte Citybuild-Spielweise von LTE zu dir passt.</p></article>
+        <article class="step-card reveal"><div class="step-no">02</div><h3>Kurz vorstellen</h3><p>Nenne deinen Minecraft-Namen und erzähle kurz, was du gerne spielst oder gemeinsam mit LTE machen möchtest.</p></article>
+        <article class="step-card reveal"><div class="step-no">03</div><h3>Ins Gespräch kommen</h3><p>Tritt unserem Discord bei und sprich dort die Clanleitung an. So könnt ihr euch kennenlernen und offene Fragen klären.</p></article>
+      </div>
+      <div class="application-box reveal">
+        <div><h3>Bewerbung vorbereiten</h3><p>Kopiere die Vorlage, fülle sie aus und tritt anschließend unserem Discord bei. Dort kannst du deine Bewerbung direkt mit der Clanleitung besprechen.</p><a class="button button-quiet application-discord" href="https://discord.gg/CFQWwkVNCM" target="_blank" rel="noopener noreferrer">Discord öffnen ↗</a></div>
+        <div><div class="application-template" id="application-template">Hallo LTE-Team! Ich möchte mich gerne bei euch bewerben.
+
+Discord-Name:
+Minecraft-Name:
+Alter:
+Spielzeit:
+Warum möchtest du LTE beitreten?
+Besitzt du OP-Items? Wenn ja, welche?
+Wie aktiv spielst du auf OPSucht?
+Wann bist du meistens online? (Nachtaktiv / Tagsüber / Beides)
+Baust du gerne oder bist du eher der Farmer-Typ und beschaffst Items für den Clan?
+Bist du Streamer? (Ja / Nein)
+Was ist dein Ziel auf OPSucht?</div><div class="copy-row"><button class="button" id="copy-application" type="button">Vorlage kopieren</button><span class="copy-status" id="copy-status" aria-live="polite"></span></div></div>
+      </div>
+    </section>
+
+    <section class="section wrap" id="ueber-lte"><div class="about-grid"><div class="about-mark reveal"><img src="assets/lte-logo.webp?v=3" alt="Originales LTE-Clanlogo"></div><div class="about-copy reveal"><div class="kicker">Das ist LTE</div><h2>Low Tempo.<br><span style="color:var(--gold2);font-style:italic">Voller Einsatz.</span></h2><p>LTE steht für Low Tempo Elite — ein Clan, der Citybuild und gemeinsame Projekte in den Mittelpunkt stellt. Ob bauen, Ideen sammeln oder einfach zusammen online sein: Bei uns darf der Weg genauso viel Spaß machen wie das Ergebnis.</p><p>Diese Website ist unser Treffpunkt im Netz. Hier wächst die Geschichte von LTE weiter — mit den Projekten, Momenten und Ideen unseres Clans.</p><div class="about-list"><div><i>✦</i> Gemeinsame Bauprojekte</div><div><i>✦</i> Citybuild-Community</div><div><i>✦</i> Hilfsbereitschaft</div><div><i>✦</i> Spielen ohne Hektik</div></div></div></div></section>
+    <section class="closing wrap" id="kontakt"><div class="closing-card reveal"><div><h2>Dein nächster Block wartet.</h2><p>LTE — Low Tempo Elite. Gemeinsam wird aus einer Idee ein Ort.</p></div><a class="button" href="#start">Zurück zum Anfang ↑</a></div></section>
+  </main>
+  <footer class="footer wrap"><span><b>LTE — LOW TEMPO ELITE</b> · Clanwebsite</span><span>Mit Leidenschaft gebaut. Block für Block.</span></footer>
+  <script>
+    const warpCopyButton=document.getElementById('copy-warp-command'),warpCopyStatus=document.getElementById('warp-copy-status');
+    if(warpCopyButton&&warpCopyStatus){warpCopyButton.addEventListener('click',async()=>{try{await navigator.clipboard.writeText('/sw LTE');warpCopyStatus.textContent='Befehl kopiert. Jetzt auf CB5 im Chat einfügen.';warpCopyStatus.classList.add('is-copied')}catch{warpCopyStatus.textContent='Kopieren nicht möglich. Befehl: /sw LTE';warpCopyStatus.classList.remove('is-copied')}})}
+    const navToggle=document.querySelector('.nav-toggle'),mainNavigation=document.getElementById('main-navigation');
+    if(navToggle&&mainNavigation){const closeNav=()=>{navToggle.setAttribute('aria-expanded','false');navToggle.setAttribute('aria-label','Menü öffnen');navToggle.querySelector('.nav-toggle-label').textContent='Menü';mainNavigation.classList.remove('is-open')};navToggle.addEventListener('click',()=>{const open=navToggle.getAttribute('aria-expanded')!=='true';navToggle.setAttribute('aria-expanded',String(open));navToggle.setAttribute('aria-label',open?'Menü schließen':'Menü öffnen');navToggle.querySelector('.nav-toggle-label').textContent=open?'Schließen':'Menü';mainNavigation.classList.toggle('is-open',open)});mainNavigation.querySelectorAll('a').forEach(link=>link.addEventListener('click',closeNav));document.addEventListener('keydown',event=>{if(event.key==='Escape'&&navToggle.getAttribute('aria-expanded')==='true'){closeNav();navToggle.focus()}});window.addEventListener('resize',()=>{if(window.innerWidth>820)closeNav()})}
+    const portalLogo=document.getElementById('portal-scroll-logo');
+    if(portalLogo){const portalStory=document.getElementById('portal-story'),reduceMotion=matchMedia('(prefers-reduced-motion:reduce)');let portalFrame=0;const updatePortalLogo=()=>{const travel=Math.max(1,portalStory.offsetHeight-window.innerHeight),progress=(reduceMotion.matches||window.innerWidth<=560)?1:Math.min(1,Math.max(0,-portalStory.getBoundingClientRect().top/travel));portalLogo.style.setProperty('--logo-y',(-58*progress)+'px');portalLogo.style.setProperty('--logo-z',(155*progress)+'px');portalLogo.style.setProperty('--logo-scale',(0.56+.55*progress).toFixed(3))};const onPortalScroll=()=>{if(portalFrame)return;portalFrame=requestAnimationFrame(()=>{portalFrame=0;updatePortalLogo()})};window.addEventListener('scroll',onPortalScroll,{passive:true});window.addEventListener('resize',updatePortalLogo);reduceMotion.addEventListener?.('change',updatePortalLogo);updatePortalLogo()}
+    if(matchMedia('(pointer:fine)').matches&&!matchMedia('(prefers-reduced-motion:reduce)').matches){document.querySelectorAll('.member-card').forEach(card=>{card.addEventListener('pointermove',e=>{const r=card.getBoundingClientRect(),px=(e.clientX-r.left)/r.width,py=(e.clientY-r.top)/r.height;card.style.setProperty('--mx',(px*100)+'%');card.style.setProperty('--my',(py*100)+'%');card.style.setProperty('--tilt-x',((px-.5)*10)+'deg');card.style.setProperty('--tilt-y',((.5-py)*10)+'deg')});card.addEventListener('pointerleave',()=>{card.style.removeProperty('--tilt-x');card.style.removeProperty('--tilt-y')})})}
+    const copyButton=document.getElementById('copy-application');
+    if(copyButton){copyButton.addEventListener('click',async()=>{const text=document.getElementById('application-template').innerText;const status=document.getElementById('copy-status');try{await navigator.clipboard.writeText(text);status.textContent='Vorlage kopiert.'}catch{status.textContent='Bitte markiere und kopiere die Vorlage manuell.'}})}
+    const io=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+  </script>
+  <div class="harry-overlay" id="harry-overlay" hidden>
+    <section class="harry-dialog" role="dialog" aria-modal="true" aria-labelledby="harry-title" aria-describedby="harry-message">
+      <button class="harry-close" id="harry-close" type="button" aria-label="Harry-Fenster schließen">×</button>
+      <div class="harry-kicker">Ein geheimes Portalwesen</div>
+      <div class="harry-scene" aria-hidden="true">
+        <div class="harry-shadow"></div>
+        <div class="harry-wool"></div>
+        <div class="harry-head"><span class="harry-ear left"></span><span class="harry-ear right"></span><span class="harry-eye left"></span><span class="harry-eye right"></span><span class="harry-muzzle"></span></div>
+        <span class="harry-leg l1"></span><span class="harry-leg l2"></span><span class="harry-leg l3"></span><span class="harry-leg l4"></span>
+      </div>
+      <h2 id="harry-title">Harry ist aus dem Portal gehüpft!</h2>
+      <p id="harry-message">Das LTE-Schaf und heimliche Wächter vom Clanplot. Määäh!</p>
+      <button class="button" id="harry-return" type="button">Harry zurück aufs Plot schicken</button>
+    </section>
+  </div>
+  <script>
+    const harryPortal=document.getElementById('portal-scroll-logo'),harryOverlay=document.getElementById('harry-overlay'),harryClose=document.getElementById('harry-close'),harryReturn=document.getElementById('harry-return');
+    if(harryPortal&&harryOverlay&&harryClose&&harryReturn){
+      let harryClicks=0,harryReset;
+      const revealHarry=()=>{harryClicks++;clearTimeout(harryReset);harryReset=setTimeout(()=>{harryClicks=0},3500);if(harryClicks>=3){harryClicks=0;harryOverlay.hidden=false;harryClose.focus()}};
+      const closeHarry=()=>{harryOverlay.hidden=true;harryPortal.focus()};
+      harryPortal.addEventListener('click',revealHarry);
+      harryPortal.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();revealHarry()}});
+      harryClose.addEventListener('click',closeHarry);harryReturn.addEventListener('click',closeHarry);
+      harryOverlay.addEventListener('click',e=>{if(e.target===harryOverlay)closeHarry()});
+      document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!harryOverlay.hidden)closeHarry()});
+    }
+  </script>
+<script src="cinematic.js?v=clan-dark" defer></script><script>
+  (() => {
+    const video = document.querySelector('.portal-trailer');
+    const toggle = document.querySelector('#trailer-play');
+    const sound = document.querySelector('#trailer-sound');
+    const key = 'lte-trailer-enabled';
+    let saved = null;
+    try { saved = localStorage.getItem(key); } catch {}
+    let enabled = saved === null ? !matchMedia('(prefers-reduced-motion: reduce)').matches : saved === 'true';
+    let visible = false;
+    let timer;
+    let nextStart = 0;
+
+    function updateToggle() {
+      toggle.setAttribute('aria-pressed', String(enabled));
+      toggle.querySelector('span').textContent = enabled ? 'an' : 'aus';
+    }
+
+    function stop() {
+      video.classList.remove('is-playing');
+      video.pause();
+      video.muted = true;
+      sound.hidden = true;
+      sound.textContent = 'Ton einschalten';
+    }
+
+    function schedule() {
+      clearTimeout(timer);
+      if (!enabled || !visible || document.hidden) return;
+      if (!nextStart) nextStart = Date.now() + 5000;
+      timer = setTimeout(() => {
+        if (!enabled || !visible || document.hidden) return;
+        nextStart = Date.now() + 5 * 60 * 1000;
+        schedule();
+        video.currentTime = 0;
+        video.muted = true;
+        video.play().catch(stop);
+      }, Math.max(0, nextStart - Date.now()));
+    }
+
+    video.addEventListener('playing', () => {
+      if (!enabled || !visible || document.hidden) return stop();
+      video.classList.add('is-playing');
+      sound.hidden = false;
+    });
+    video.addEventListener('ended', stop);
+    toggle.addEventListener('click', () => {
+      enabled = !enabled;
+      try { localStorage.setItem(key, String(enabled)); } catch {}
+      nextStart = enabled ? Date.now() : 0;
+      if (!enabled) stop();
+      updateToggle();
+      schedule();
+    });
+    sound.addEventListener('click', () => {
+      video.muted = !video.muted;
+      sound.textContent = video.muted ? 'Ton einschalten' : 'Ton ausschalten';
+    });
+    document.addEventListener('visibilitychange', () => {
+      if (document.hidden) stop();
+      schedule();
+    });
+    new IntersectionObserver(([entry]) => {
+      visible = entry.isIntersecting;
+      if (!visible) stop();
+      schedule();
+    }, { threshold: .12 }).observe(document.querySelector('#portal'));
+    updateToggle();
+  })();
+  </script>
+ </body></html>
